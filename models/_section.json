@@ -99,7 +99,8 @@
         "columns",
         "fragment",
         "accordion",
-        "stats-cards"
+        "stats-cards",
+        "bloco-cards"
       ]
     }
   ]
