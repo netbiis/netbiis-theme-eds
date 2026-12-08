@@ -227,7 +227,7 @@
       {
         "component": "text",
         "valueType": "string",
-        "name": "name",
+        "name": "name_of_people",
         "label": "Nome"
       },
       {
