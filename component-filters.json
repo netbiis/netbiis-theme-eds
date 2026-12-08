@@ -27,6 +27,12 @@
     ]
   },
   {
+    "id": "bloco-cards",
+    "components": [
+      "pessoa"
+    ]
+  },
+  {
     "id": "cards",
     "components": [
       "card"

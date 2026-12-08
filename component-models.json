@@ -208,6 +208,49 @@
     ]
   },
   {
+    "id": "pessoa",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Foto",
+        "multi": false
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Texto alternativo da foto",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "name",
+        "label": "Nome"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "role",
+        "label": "Cargo"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "bio",
+        "label": "Biografia",
+        "value": ""
+      },
+      {
+        "component": "aem-content",
+        "name": "linkedin",
+        "label": "Perfil no LinkedIn"
+      }
+    ]
+  },
+  {
     "id": "card",
     "fields": [
       {

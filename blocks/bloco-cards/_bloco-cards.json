@@ -1,0 +1,87 @@
+{
+  "definitions": [
+    {
+      "title": "Bloco Cards",
+      "id": "bloco-cards",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Bloco Cards",
+              "filter": "bloco-cards"
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "Pessoa",
+      "id": "pessoa",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block/item",
+            "template": {
+              "name": "Pessoa",
+              "model": "pessoa"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "pessoa",
+      "fields": [
+        {
+          "component": "reference",
+          "valueType": "string",
+          "name": "image",
+          "label": "Foto",
+          "multi": false
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "imageAlt",
+          "label": "Texto alternativo da foto",
+          "value": ""
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "name",
+          "label": "Nome"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "role",
+          "label": "Cargo"
+        },
+        {
+          "component": "richtext",
+          "valueType": "string",
+          "name": "bio",
+          "label": "Biografia",
+          "value": ""
+        },
+        {
+          "component": "aem-content",
+          "name": "linkedin",
+          "label": "Perfil no LinkedIn"
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "bloco-cards",
+      "components": [
+        "pessoa"
+      ]
+    }
+  ]
+}

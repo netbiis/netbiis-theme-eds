@@ -1,0 +1,102 @@
+.bloco-cards {
+  --bloco-cards-card-min-width: 260px;
+}
+
+
+.bloco-cards > ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* BP-SM */
+
+@media (width >= 600px) {
+  .bloco-cards > ul {
+    grid-template-columns:
+      repeat(
+        auto-fill,
+        minmax(
+          min(100%, var(--bloco-cards-card-min-width)),
+          1fr
+        )
+      );
+  }
+}
+
+
+.bloco-cards-item {
+  min-width: 0;
+}
+
+
+.bloco-cards-card {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  background-color: var(--background-color);
+}
+
+
+.bloco-cards-image {
+  aspect-ratio: 1;
+  overflow: hidden;
+  line-height: 0;
+}
+
+
+.bloco-cards-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+
+.bloco-cards-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.bloco-cards-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+
+.bloco-cards-name,
+.bloco-cards-role,
+.bloco-cards-bio {
+  margin: 0;
+}
+
+
+.bloco-cards-name {
+  font-size: var(--heading-font-size-m);
+}
+
+
+.bloco-cards-role {
+  color: var(--dark-color);
+}
+
+
+.bloco-cards-bio > :first-child {
+  margin-top: 0;
+}
+
+
+.bloco-cards-link {
+  align-self: flex-start;
+  margin-top: auto;
+}
